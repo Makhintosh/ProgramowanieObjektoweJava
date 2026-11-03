@@ -1,0 +1,6 @@
+Car extends Engine: źle, car nie jest rodzajem silnika, mogłoby być klasa bazowa car i podklasa np electricCar
+Dog extends Animal: dobre
+Library extends Book: źle, powinno być na odwrót
+Manager extends Employee: dobre
+House extends Address: źle, rodzaj domu powinien extendować House
+ElectricCar extends Car, dobre

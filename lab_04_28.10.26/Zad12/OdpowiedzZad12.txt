@@ -1,0 +1,2 @@
+IS-A oznacza logiczne dziedziczenie obiektów.
+np. Car IS-A Vehicle, co oznacza, że samochód jest typem pojazdu, na odwrót nie miałoby to sensu
