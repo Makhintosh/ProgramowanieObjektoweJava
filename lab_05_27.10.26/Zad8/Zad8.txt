@@ -1,0 +1,16 @@
+Zamiast:
+public static void makeSound(
+        Animal animal
+) {
+    if (animal instanceof Dog dog) {
+        dog.makeSound();
+    } else if (animal instanceof Cat cat) {
+        cat.makeSound();
+    } else if (animal instanceof Cow cow) {
+        cow.makeSound();
+    }
+}
+Można dać po prostu:
+animal.makeSound();
+
+instanceof ma sens wtedy, gdy rzeczywiście potrzebujemy zachowania charakterystycznego dla konkretnej podklasy, którego nie da się sensownie umieścić we wspólnym kontrakcie.
