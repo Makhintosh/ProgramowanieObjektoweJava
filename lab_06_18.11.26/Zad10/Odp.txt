@@ -1,0 +1,8 @@
+Car - Engine: kompozycja HAS-A – samochód posiada silnik
+Dog - Animal: dziedziczenie IS-A – pies jest zwierzęciem
+House - Address: agregacja HAS-A – dom ma przypisany adres
+Manager - Employee: dziedziczenie IS-A – menedżer jest pracownikiem
+Computer - Processor: agregacja HAS-A – komputer posiada procesor jako swój podzespół
+Student - University: inna asocjacja USES-A – student uczęszcza na uczelnię
+Book - Author: agregacja HAS-A – książka ma autora, ale autor istnieje niezależnie od książki
+Order - PaymentMethod: agregacja HAS-A – zamówienie wykorzystuje wybraną metodę płatności

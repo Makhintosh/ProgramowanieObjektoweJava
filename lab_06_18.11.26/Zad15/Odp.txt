@@ -1,0 +1,47 @@
+Shape - abstrakcyjna:
+Wspólny stan: Tak - wszystkie figury mogą współdzielić podstawowe pola.
+Naturalne IS-A: Tak – koło, kwadrat czy trójkąt to rodzaje figury
+Kontrakt dla wielu niezwiązanych klas: Nie - dotyczy tylko figur
+Częściowa implementacja: Tak - może zawierać move(), ale zostawić calculateArea() jako abstakcyjne
+
+Printable - interfejs:
+Wspólny stan: Nie - wydruk nie wymaga wspólnych pól.
+Naturalne IS-A: Nie - opisuje cechę, a nie rodzaj obiektu.
+Kontrakt dla wielu niezwiązanych klas: Tak - można drukować fakturę, raport czy bilet.
+Częściowa implementacja: Nie - każda klasa sama określa, jak realizuje wydruk.
+
+Employee - abstrakcyjna:
+Wspólny stan: Tak - każdy pracownik ma wspólne dane, np. imię i podstawę pensji.
+Naturalne IS-A: Tak - programista, menedżer czy sprzedawca to rodzaje pracownika.
+Kontrakt dla wielu niezwiązanych klas: Nie - dotyczy tylko pracowników.
+Częściowa implementacja: Tak - może zawierać drukowanie paska wypłaty, a obliczanie pensji zostawić jako abstrakcyjne
+
+Comparable - interfejs:
+Wspólny stan: Nie - porównywanie nie wymaga wspólnych pól.
+Naturalne IS-A: Nie - oznacza umiejętność porównywania obiektów, a nie rodzaj bytu.
+Kontrakt dla wielu niezwiązanych klas: Tak - można porównywać liczby, napisy, daty czy pracowników.
+Częściowa implementacja: Nie - logika porównania zależy w całości od konkretnej klasy.
+
+Vehicle - abstrakcyjna:
+Wspólny stan: Tak - wszystkie pojazdy mają wspólne pola, np. prędkość czy markę.
+Naturalne IS-A: Tak - samochód, motocykl czy ciężarówka to rodzaje pojazdu.
+Kontrakt dla wielu niezwiązanych klas: Nie - dotyczy tylko pojazdów.
+Częściowa implementacja: Tak - może zawierać wspólne zatrzymywanie, a tankowanie zostawić jako abstrakcyjne.
+
+Encryptable - interfejs:
+Wspólny stan: Nie - szyfrowanie nie wymaga wspólnych pól.
+Naturalne IS-A: Nie - opisuje cechę, a nie rodzaj obiektu.
+Kontrakt dla wielu niezwiązanych klas: Tak - można zaszyfrować wiadomość, plik czy hasło.
+Częściowa implementacja: Nie - sposób szyfrowania zależy od konkretnego typu danych.
+
+NotificationSender - interfejs:
+Wspólny stan: Nie - różne kanały wysyłki nie współdzielą stanu.
+Naturalne IS-A: Nie - definiuje rolę usługi wysyłającej powiadomienia.
+Kontrakt dla wielu niezwiązanych klas: Tak - mogą go implementować różne usługi wysyłki.
+Częściowa implementacja: Nie - każda klasa całkowicie po swojemu realizuje wysyłkę.
+
+Account - abstrakcyjna:
+Wspólny stan: Tak - każde konto ma wspólne pola, np. numer konta, właściciela i saldo.
+Naturalne IS-A: Tak - konto oszczędnościowe czy rozliczeniowe to rodzaje konta.
+Kontrakt dla wielu niezwiązanych klas: Nie - dotyczy tylko kont.
+Częściowa implementacja: Tak - może zawierać wpłatę i sprawdzanie salda, a naliczanie odsetek zostawić jako abstrakcyjne.
